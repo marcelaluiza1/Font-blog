@@ -1,0 +1,89 @@
+body{
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+/*	background-image: url('Images/notebook.png');*/
+/*	background-repeat: no-repeat;
+	background-attachment: fixed;*/
+	cursor: url('images/pencil.png'), auto;
+}
+
+h1{
+font-family: scotch-display, sans-serif;
+font-style: normal;
+font-weight: 300;
+font-size: 100px;
+text-align: center;
+padding-left: 60px;
+padding-right: 60px;
+}
+
+p {
+font-family: "hilde-sharp", sans-serif;
+font-weight: 400;
+font-style: normal;
+width: 60ch;
+}
+ 
+#designer{
+	font-size: 28px;
+	justify-content: center;
+	display: flex;
+}
+
+#release{
+	font-size: 28px;
+	justify-content: center;
+	display: flex;
+}
+
+ #paragraph1{ 
+ 	font-size: 25px;
+  }
+#paragraph2{
+	font-size: 25px;
+}
+
+.textbox {
+	width: 100vw;
+	min-height: 85px;
+	padding-left: 60px;
+	padding-right: 60px;
+	border-bottom: solid 1.5px cyan;
+	display: flex;
+	justify-content: center;
+}
+
+.redlineleft {
+	height: 100vh;
+	width: 0px;
+	position: fixed;
+	left: 60px;
+	border-right: solid 1.5px red;
+}
+
+.redlineright {
+	height: 100vh;
+	width: 0px;
+	position: fixed;
+	right: 60px;
+	border-left: solid 1.5px red;
+}
+
+@media (max-width: 682px) {
+	p {
+		width: 30ch;
+	}
+	h1 {
+		font-size: 80px;
+	}
+}
+
+#pencil{
+	position: absolute;
+	top: 200px;
+	right: 100px;
+	height: 800px;
+}
+
